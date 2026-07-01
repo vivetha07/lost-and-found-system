@@ -1,0 +1,65 @@
+<template>
+
+<div class="container">
+
+<h1 class="title">Campus Lost & Found Dashboard 🚀</h1>
+
+<div class="filters">
+
+<lightning-input
+label="Search Item"
+value={searchKey}
+onchange={handleSearch}>
+</lightning-input>
+
+<lightning-combobox
+label="Filter by Status"
+value={statusFilter}
+options={statusOptions}
+onchange={handleStatusChange}>
+</lightning-combobox>
+
+</div>
+
+<p class="count">Total Records: {items.length}</p>
+
+<table class="table">
+
+<thead>
+<tr>
+<th>Item Name</th>
+<th>Type</th>
+<th>Location</th>
+<th>Date</th>
+<th>Status</th>
+</tr>
+</thead>
+
+<tbody>
+
+<template for:each={items} for:item="item">
+
+<tr key={item.Id}>
+
+<td>{item.Name}</td>
+
+<td>{item.Item_Type__c}</td>
+
+<td>{item.Location__c}</td>
+
+<td>{item.Date_Lost_Found__c}</td>
+
+<td>
+<span class="status">{item.Status__c}</span>
+</td>
+
+</tr>
+
+</template>
+
+</tbody>
+</table>
+
+</div>
+
+</template>

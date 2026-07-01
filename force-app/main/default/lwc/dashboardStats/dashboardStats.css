@@ -1,0 +1,47 @@
+.welcome-banner{
+    background: linear-gradient(135deg,#4facfe,#00f2fe);
+    padding:25px;
+    border-radius:12px;
+    text-align:center;
+    color:white;
+    margin-bottom:25px;
+}
+
+.welcome-banner h1{
+    font-size:28px;
+}
+
+.stats-container{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:20px;
+}
+
+.card{
+    padding:20px;
+    border-radius:12px;
+    text-align:center;
+    color:white;
+    font-weight:bold;
+    transition:transform 0.3s;
+}
+
+.card:hover{
+    transform:scale(1.05);
+}
+
+.card p{
+    font-size:28px;
+}
+
+.total{
+    background:#3b82f6;
+}
+
+.lost{
+    background:#ef4444;
+}
+
+.found{
+    background:#10b981;
+}

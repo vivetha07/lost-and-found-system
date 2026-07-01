@@ -1,0 +1,43 @@
+<template>
+    <div class="container">
+
+        <!-- LOST ITEMS -->
+        <div class="box lost">
+            <h2>🔴 Lost Items</h2>
+
+            <template if:true={lostItems}>
+                <template for:each={lostItems} for:item="item">
+                    <div key={item.Id} class="card">
+                        <p class="title">{item.Name}</p>
+                        <p>{item.Description__c}</p>
+                        <p>📍 {item.Location__c}</p>
+                    </div>
+                </template>
+            </template>
+
+            <template if:false={lostItems}>
+                <p>No Lost Items</p>
+            </template>
+        </div>
+
+        <!-- FOUND ITEMS -->
+        <div class="box found">
+            <h2>🟢 Found Items</h2>
+
+            <template if:true={foundItems}>
+                <template for:each={foundItems} for:item="item">
+                    <div key={item.Id} class="card">
+                        <p class="title">{item.Name}</p>
+                        <p>{item.Description__c}</p>
+                        <p>📍 {item.Location__c}</p>
+                    </div>
+                </template>
+            </template>
+
+            <template if:false={foundItems}>
+                <p>No Found Items</p>
+            </template>
+        </div>
+
+    </div>
+</template>

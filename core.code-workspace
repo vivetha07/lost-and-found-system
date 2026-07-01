@@ -1,0 +1,19 @@
+{
+  "folders": [
+    {
+      "path": "d:/lost and found original"
+    }
+  ],
+  "settings": {
+    "eslint.workingDirectories": [
+      "d:/lost and found original"
+    ],
+    "eslint.validate": [
+      "javascript",
+      "typescript"
+    ],
+    "eslint.options": {
+      "overrideConfigFile": "d:\\lost and found original\\.eslintrc.json"
+    }
+  }
+}
